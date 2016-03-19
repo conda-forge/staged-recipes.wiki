@@ -15,7 +15,7 @@ Helpful links when creating conda recipes.
 ## OS X related information
 
 * [Matthew Brett's Documentation on OS X](http://matthew-brett.github.io/docosx/)
-* [Runtime linking of Mac](http://matthew-brett.github.io/docosx/mac_runtime_link.html)
+* [Runtime linking on Mac](http://matthew-brett.github.io/docosx/mac_runtime_link.html)
 * [Spinning wheels](https://github.com/MacPython/wiki/wiki/Spinning-wheels)
 
 ## Windows related pages
