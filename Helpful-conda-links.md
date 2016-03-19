@@ -1,0 +1,33 @@
+Helpful links when creating conda recipes.
+
+## General recipe information
+
+* [Conda documentation](http://conda.pydata.org/docs/index.html)
+* [conda documentation on building packages](http://conda.pydata.org/docs/building/build.html)
+* [the meta.yaml file](http://conda.pydata.org/docs/building/meta-yaml.html#the-meta-yaml-file)
+* [Environmental variables](http://conda.pydata.org/docs/building/environment-vars.html)
+
+## Source for conda recipes
+* [conda/conda-recipes](https://github.com/conda/conda-recipes)
+* [ContinuumIO/anaconda-recipes](https://github.com/ContinuumIO/anaconda-recipes)
+* [hajs/pylodger](https://github.com/hajs/pylodger)
+
+## OS X related information
+
+* [Matthew Brett's Documentation on OS X](http://matthew-brett.github.io/docosx/)
+* [Runtime linking of Mac](http://matthew-brett.github.io/docosx/mac_runtime_link.html)
+* [Spinning wheels](https://github.com/MacPython/wiki/wiki/Spinning-wheels)
+
+## Windows related pages
+
+* [Windows recipe patterns](https://github.com/conda/conda-build/wiki/Windows-recipe-patterns)
+* [VC features](https://github.com/conda/conda/wiki/VC-features)
+* [Building from source of Windows 32 bit and 64 bit](https://github.com/conda/conda-recipes/wiki/Building-from-Source-on-Windows-32-bit-and-64-bit)
+* [Using Microsoft Visual C with Python](http://matthew-brett.github.io/pydagogue/python_msvc.html)
+* [Windows DLL notes](https://github.com/numpy/numpy/wiki/windows-dll-notes)
+* [Matthew Brett's guide to developing on windows](http://matthew-brett.github.io/pydagogue/develop_windows.html)
+
+## Utilities
+
+* [delocate : OS X](https://github.com/matthew-brett/delocate)
+* [auditwheel : Linux](https://github.com/pypa/auditwheel)
