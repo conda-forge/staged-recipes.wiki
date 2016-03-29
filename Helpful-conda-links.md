@@ -26,6 +26,7 @@ Helpful links when creating conda recipes.
 * [Using Microsoft Visual C with Python](http://matthew-brett.github.io/pydagogue/python_msvc.html)
 * [Windows DLL notes](https://github.com/numpy/numpy/wiki/windows-dll-notes)
 * [Matthew Brett's guide to developing on windows](http://matthew-brett.github.io/pydagogue/develop_windows.html)
+* [Why it is important to match compilers of all libraries being used (use same MSVC runtime)](http://siomsystems.com/mixing-visual-studio-versions/)
 
 ## Utilities
 
