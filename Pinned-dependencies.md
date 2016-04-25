@@ -10,7 +10,7 @@ In order to maintain a freely installable collection of built distributions, we 
           'zlib': 'zlib 1.2*',
           'readline': 'readline 6.2*',
           'openssl': 'openssl 1.0.2g',
-          'libtiff': 'libtiff 4.0.*',  # FIXME: Maybe we should drop this. The real issue is the jpeg and xz used to build libtiff.
+          'libtiff': 'libtiff 4.0.*',
           'freetype': 'freetype 2.5.*',
           'libpng': 'libpng 1.6*',
 ```
