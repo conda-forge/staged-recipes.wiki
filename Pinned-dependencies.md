@@ -13,5 +13,6 @@ In order to maintain a freely installable collection of built distributions, we 
           'openssl': 'openssl 1.0.*',
           'libtiff': 'libtiff 4.0.*',
           'freetype': 'freetype 2.5.*',
+          'fontconfig': 'fontconfig 2.11.*',
           'libpng': 'libpng 1.6*',
 ```
