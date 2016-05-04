@@ -2,7 +2,6 @@ In order to maintain a freely installable collection of built distributions, we 
 
 ```
           'jpeg': 'jpeg 9*',
-          'libtiff': 'libtiff 4*',
           'xz': 'xz 5.0.*',  # To be changed once we have the Python recipe.
           'libnetcdf': 'libnetcdf 4.3*',
           'hdf5': 'hdf5 1.8.15*',
