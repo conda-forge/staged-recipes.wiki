@@ -8,7 +8,7 @@ In order to maintain a freely installable collection of built distributions, we 
           'tk': 'tk 8.5*',
           'zlib': 'zlib 1.2*',
           'readline': 'readline 6.2*',
-          'ncurses': 'ncurses 5.9.*',
+          'ncurses': 'ncurses 5.9*',
           'openssl': 'openssl 1.0.*',
           'libtiff': 'libtiff 4.0.*',
           'freetype': 'freetype 2.5.*',
