@@ -11,7 +11,7 @@ In order to maintain a freely installable collection of built distributions, we 
           'ncurses': 'ncurses 5.9*',
           'openssl': 'openssl 1.0.*',
           'libtiff': 'libtiff 4.0.*',
-          'freetype': 'freetype 2.5.*',
+          'freetype': 'freetype 2.6*',
           'fontconfig': 'fontconfig 2.11.*',
           'libpng': 'libpng 1.6*',
 ```
