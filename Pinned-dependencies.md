@@ -1,6 +1,7 @@
 In order to maintain a freely installable collection of built distributions, we currently attempt to provide builds against the following dependency versions:
 
 ```
+          'bzip2': 'bzip2 1.0.*',
           'fontconfig': 'fontconfig 2.11.*',
           'freetype': 'freetype 2.6*',
           'hdf5': 'hdf5 1.8.15*',
@@ -10,8 +11,9 @@ In order to maintain a freely installable collection of built distributions, we 
           'libpng': 'libpng 1.6*',
           'libtiff': 'libtiff 4.0.*',
           'ncurses': 'ncurses 5.9*',
-          'openssl': 'openssl 1.0.*',
+          'openssl': 'openssl 1.0*',
           'readline': 'readline 6.2*',
+          'sqlite': 'sqlite 3.9.*',
           'tk': 'tk 8.5*',
           'xz': 'xz 5.0.*',  # To be changed once we have the Python recipe.
           'zlib': 'zlib 1.2*',
