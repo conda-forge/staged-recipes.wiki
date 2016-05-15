@@ -10,7 +10,7 @@ To providing features add the following lines to the build section.
 ```yaml
 build:
     features:
-        - vc9  # [win and py27]
+        - vc9   # [win and py27]
         - vc10  # [win and py34]
         - vc14  # [win and py35]
 ```
