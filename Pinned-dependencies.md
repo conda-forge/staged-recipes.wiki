@@ -9,7 +9,7 @@ In order to maintain a freely installable collection of built distributions, we 
           'icu': 'icu 56.*',
           'jpeg': 'jpeg 9*',
           'libnetcdf': 'libnetcdf 4.4*',
-          'libpng': 'libpng 1.6*',
+          'libpng': 'libpng >=1.6.21,<1.7',
           'libtiff': 'libtiff 4.0.*',
           'ncurses': 'ncurses 5.9*',
           'openssl': 'openssl 1.0*',
