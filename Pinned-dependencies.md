@@ -19,3 +19,5 @@ In order to maintain a freely installable collection of built distributions, we 
           'xz': 'xz 5.0.*',  # To be changed once we have the Python recipe.
           'zlib': 'zlib 1.2*',
 ```
+
+Please note: currently this content is duplicated in [pin_the_slow_way.py](https://github.com/conda-forge/conda-forge.github.io/blob/master/scripts/pin_the_slow_way.py).
