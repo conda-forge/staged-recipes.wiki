@@ -27,6 +27,7 @@ Helpful links when creating conda recipes.
 * [Windows DLL notes](https://github.com/numpy/numpy/wiki/windows-dll-notes)
 * [Matthew Brett's guide to developing on windows](http://matthew-brett.github.io/pydagogue/develop_windows.html)
 * [Why it is important to match compilers of all libraries being used (use same MSVC runtime)](http://siomsystems.com/mixing-visual-studio-versions/)
+* [String substitution and replacing in batch files](http://scripts.dragon-it.co.uk/scripts.nsf/docs/batch-search-replace-substitute)
 
 ## Utilities
 
