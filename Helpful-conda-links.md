@@ -29,6 +29,9 @@ Helpful links when creating conda recipes.
 * [Matthew Brett's guide to developing on windows](http://matthew-brett.github.io/pydagogue/develop_windows.html)
 * [Why it is important to match compilers of all libraries being used (use same MSVC runtime)](http://siomsystems.com/mixing-visual-studio-versions/)
 * [String substitution and replacing in batch files](http://scripts.dragon-it.co.uk/scripts.nsf/docs/batch-search-replace-substitute)
+* [Process explorer: figure out which process is holding onto files](https://technet.microsoft.com/en-us/sysinternals/bb896653.aspx)
+* [Dependency Walker: figure out which DLLs are causing you trouble](http://www.dependencywalker.com/)
+* [Process Monitor: filesystem, process/thread, registry activity monitoring](https://technet.microsoft.com/en-us/sysinternals/processmonitor.aspx)
 
 ## Utilities
 
