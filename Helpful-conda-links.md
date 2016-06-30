@@ -6,6 +6,7 @@ Helpful links when creating conda recipes.
 * [conda documentation on building packages](http://conda.pydata.org/docs/building/build.html)
 * [the meta.yaml file](http://conda.pydata.org/docs/building/meta-yaml.html#the-meta-yaml-file)
 * [Environmental variables](http://conda.pydata.org/docs/building/environment-vars.html)
+* [Renaming libraries to avoid conflicts with system libraries](https://github.com/conda-forge/staged-recipes/issues/872#issuecomment-228510750)
 
 ## Source for conda recipes
 * [conda/conda-recipes](https://github.com/conda/conda-recipes)
@@ -33,3 +34,4 @@ Helpful links when creating conda recipes.
 
 * [delocate : OS X](https://github.com/matthew-brett/delocate)
 * [auditwheel : Linux](https://github.com/pypa/auditwheel)
+* [redll : renaming Windows DLLs and fixing things that use them](https://github.com/njsmith/redll)
