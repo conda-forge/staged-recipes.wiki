@@ -1,6 +1,6 @@
-1. How do I find the hash?
+1. How do I start editing the recipe?
 
-2. How do I start editing the recipe?
+2. How do I find the hash?
 
 3. How do I exclude a platform?
 
@@ -17,9 +17,16 @@
 
     If you have a package which links against numpy you need to build and run against the same version of numpy. 
     Putting `numpy x.x` in the build and run requirements ensure that a separate package will be built for each
-    version of numpy that conda-forge uilds against.
+    version of numpy that conda-forge builds against.
 
 5. What does the `build: 0` entry mean?
+
+    The build number is used when the source code for the package has not changed but you need to make a new
+    build. For example, if one of the dependencies of the package was not properly specified the first time
+    you build a package, then when you fix the dependency and rebuild the package you should increase the build 
+    number.
+
+    When the package version changes you should reset the build number to `0`.
 
 6. Do I have to import all of my unit tests into the recipe's `test` field?
 
