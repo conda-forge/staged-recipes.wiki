@@ -16,8 +16,8 @@ In order to maintain a freely installable collection of built distributions, we 
           'ncurses': 'ncurses 5.9*',
           'openssl': 'openssl 1.0.*',
           'readline': 'readline 6.2*',
-          'sqlite': 'sqlite 3.9.*',
+          'sqlite': 'sqlite 3.13.*',
           'tk': 'tk 8.5.*',
-          'xz': 'xz 5.0.*',  # To be changed once we have the Python recipe.
+          'xz': 'xz 5.2.*',
           'zlib': 'zlib 1.2.*',
 ```
