@@ -15,6 +15,10 @@
 
 4. What does `numpy x.x` mean?
 
+    If you have a package which links against numpy you need to build and run against the same version of numpy. 
+    Putting `numpy x.x` in the build and run requirements ensure that a separate package will be built for each
+    version of numpy that conda-forge uilds against.
+
 5. What does the `build: 0` entry mean?
 
 6. Do I have to import all of my unit tests into the recipe's `test` field?
