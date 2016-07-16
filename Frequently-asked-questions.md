@@ -13,3 +13,5 @@
 7. Do all of my package's dependencies have to be in conda(-forge) already?
 
 8. How do I populate the `hash` field?
+
+9. When or why do I need to use `python setup.py install --single-version-externally-managed --record record.txt`?
