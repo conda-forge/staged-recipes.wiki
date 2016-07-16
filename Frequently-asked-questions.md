@@ -23,8 +23,13 @@
 
 6. Do I have to import all of my unit tests into the recipe's `test` field?
 
+
+
 7. Do all of my package's dependencies have to be in conda(-forge) already?
 
+    Short answer: yes. Long answer: In principle, as long as your dependencies are in at least one of
+    your user's conda channels they will be able to install your package. In practice, that is difficult 
+    to manage, and we strive to get all dependencies built in conda-forge.
 8. How do I populate the `hash` field?
 
 9. When or why do I need to use `python setup.py install --single-version-externally-managed --record record.txt`?
