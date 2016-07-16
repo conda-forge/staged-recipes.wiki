@@ -4,14 +4,14 @@
 
 3. How do I exclude a platform?
 
-Use the `skip` key in the `build` section along with a selector:
+    Use the `skip` key in the `build` section along with a selector:
 
-```yaml
-build:
-    - skip: true  # [win]
-```
+    ```yaml
+    build:
+        - skip: true  # [win]
+    ```
 
-A full description of selectors is [in the conda docs](http://conda.pydata.org/docs/building/meta-yaml.html#preprocessing-selectors).
+    A full description of selectors is [in the conda docs](http://conda.pydata.org/docs/building/meta-yaml.html#preprocessing-selectors).
 
 4. What does `numpy x.x` mean?
 
