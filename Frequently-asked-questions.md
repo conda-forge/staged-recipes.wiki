@@ -61,3 +61,7 @@
 9. **When or why do I need to use `python setup.py install --single-version-externally-managed --record record.txt`?**
 
     These options should be added to setup.py if your project uses setuptools. The goal is to prevent `setuptools` from creating an `egg-info` directory because they do not interact well with conda.
+
+10. **Do I need `bld.bat` and/or `build.sh`?**
+
+    In many cases, no. Python packages almost never need it. If the build can be done with one line you can put it in the `script` line of the `build` section.
