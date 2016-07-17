@@ -28,7 +28,7 @@
 
     ```yaml
     build:
-        - skip: true  # [win]
+        skip: true  # [win]
     ```
 
     A full description of selectors is [in the conda docs](http://conda.pydata.org/docs/building/meta-yaml.html#preprocessing-selectors).
