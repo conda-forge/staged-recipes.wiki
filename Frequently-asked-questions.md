@@ -16,7 +16,7 @@
 
     If your package is on PyPI, you can get the md5 hash from your package's page on PyPI; look for the `md5` link next to the download link for your package.
 
-    You can also generate a hash from the command line. If you go this route, the `sha256` hash is preferable to the `md5` hash.
+    You can also generate a hash from the command line on Linux (and Mac if you install the necessary tools below). If you go this route, the `sha256` hash is preferable to the `md5` hash.
 
     To generate the `md5` hash: `md5 your_sdist.tar.gz` 
 
