@@ -8,9 +8,19 @@
 
     b. Look at one of [these examples](https://github.com/conda-forge/staged-recipes/tree/master/recipes) in this repository and modify it as necessary.
 
-    Your final recipe should have no comments and follow the order in the example.
+    Your final recipe should have no comments and follow the order in the example. 
 
-2. How do I find the hash?
+    *If there are details you are not sure about please open a pull request. The conda-forge team will be happy to answer your questions.*
+
+8. How do I populate the `hash` field?
+
+    If your package is on PyPI, you can get the md5 hash from your package's page on PyPI; look for the `md5` link next to the download link for your package.
+
+    You can also generate a hash from the command line. If you go this route, the `sha256` hash is preferable to the `md5` hash.
+
+    To generate the `md5` hash: `md5 your_sdist.tar.gz` 
+
+    To generate the `sha256` hash: `shasum -a 256 your_sdist.tar.gz`
 
 3. How do I exclude a platform?
 
@@ -48,7 +58,7 @@
     your user's conda channels they will be able to install your package. In practice, that is difficult 
     to manage, and we strive to get all dependencies built in conda-forge.
 
-8. How do I populate the `hash` field?
+
 
 9. When or why do I need to use `python setup.py install --single-version-externally-managed --record record.txt`?
 
