@@ -22,7 +22,7 @@
 
     To generate the `sha256` hash: `shasum -a 256 your_sdist.tar.gz`
 
-3. How do I exclude a platform?
+3. **How do I exclude a platform?**
 
     Use the `skip` key in the `build` section along with a selector:
 
