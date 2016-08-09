@@ -21,6 +21,8 @@ Helpful links when creating conda recipes.
 
 ## Windows related pages
 
+* [Windows compiler info](https://wiki.python.org/moin/WindowsCompilers)
+* [Windows compiler info (some conda-build add-ons)](https://github.com/conda/conda-build/wiki/Windows-Compilers)
 * [Windows recipe patterns](https://github.com/conda/conda-build/wiki/Windows-recipe-patterns)
 * [VC features](https://github.com/conda/conda/wiki/VC-features)
 * [Building from source of Windows 32 bit and 64 bit](https://github.com/conda/conda-recipes/wiki/Building-from-Source-on-Windows-32-bit-and-64-bit)
