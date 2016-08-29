@@ -12,7 +12,7 @@
 
     *If there are details you are not sure about please open a pull request. The conda-forge team will be happy to answer your questions.*
 
-8. **How do I populate the `hash` field?**
+2. **How do I populate the `hash` field?**
 
     If your package is on PyPI, you can get the md5 hash from your package's page on PyPI; look for the `md5` link next to the download link for your package.
 
@@ -58,10 +58,18 @@
     your user's conda channels they will be able to install your package. In practice, that is difficult 
     to manage, and we strive to get all dependencies built in conda-forge.
 
-9. **When or why do I need to use `python setup.py install --single-version-externally-managed --record record.txt`?**
+8. **When or why do I need to use `python setup.py install --single-version-externally-managed --record record.txt`?**
 
     These options should be added to setup.py if your project uses setuptools. The goal is to prevent `setuptools` from creating an `egg-info` directory because they do not interact well with conda.
 
-10. **Do I need `bld.bat` and/or `build.sh`?**
+9. **Do I need `bld.bat` and/or `build.sh`?**
 
     In many cases, no. Python packages almost never need it. If the build can be done with one line you can put it in the `script` line of the `build` section.
+
+10. What does being a conda-forge feedstock maintainer entail?
+
+    The maintainers "job" is to:
+
+    - keep the feedstock updated by merging eventual maintenance PRs from conda-forge's bots;
+    - keep the package updated by bumping the version whenever there is a new release;
+    - answer eventual question about the package on the feedstock issue tracker.
