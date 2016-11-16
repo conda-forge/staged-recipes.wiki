@@ -3,7 +3,7 @@
 In order to maintain a freely installable collection of built distributions, we currently attempt to provide builds against the following dependency versions:
 
 ```
-          'boost': 'boost 1.61.*',
+          'boost': 'boost 1.62.*',
           'bzip2': 'bzip2 1.0.*',
           'ffmpeg': 'ffmpeg 2.8.*',
           'fontconfig': 'fontconfig 2.11.*',
