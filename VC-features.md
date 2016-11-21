@@ -15,22 +15,19 @@ build:
         - vc14  # [win and py35]
 ```
 
-Also, add a `python` dependency to the build requirements (unless it is already a requirement like NumPy for instance).
+Also, add a `python` dependency to the build requirements (unless it is already a requirement like NumPy for instance). And the `vc` packages for each Python at build and run.
 
 ```yaml
 requirements:
-    build:
-        - python  # [win]
-```
-
-Often it is required to add a `python` dependency to the test requirements. This is how you do this.
-
-```yaml
-test:
-    requires:
-        - python 2.7.*  # [win and py27]
-        - python 3.4.*  # [win and py34]
-        - python 3.5.*  # [win and py35]
+  build:
+    - python  # [win]
+    - vc 9  # [win and py27]
+    - vc 10  # [win and py34]
+    - vc 14  # [win and py35]
+  run:
+    - vc 9  # [win and py27]
+    - vc 10  # [win and py34]
+    - vc 14  # [win and py35]
 ```
 
 See: https://github.com/conda/conda/wiki/VC-features
