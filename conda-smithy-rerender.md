@@ -21,7 +21,7 @@ and commit the changes!
 
 Note that there is a bot that issue the re-rendering periodically.
 We need to re-render only when we want to force it or when there is a strike and the negotiations with
-we bots union is not going anywhere.
+the bots union is not going anywhere.
 
 PS: We need to re-render when changing:
 
