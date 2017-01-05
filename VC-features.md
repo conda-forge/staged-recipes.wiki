@@ -1,3 +1,5 @@
+Conda builds Windows packages with features as a means of keeping the Visual Studio version (``vc``) used to build packages uniform across a given Python version.
+
 # Rule of thumb
 
 - if it's a shared library that something other than Python will use, you only need python in build to activate features. You need the features block;
