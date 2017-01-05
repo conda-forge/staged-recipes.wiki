@@ -31,3 +31,4 @@ requirements:
 ```
 
 See: https://github.com/conda/conda/wiki/VC-features
+Note: py36 selector needs `conda-build >= 2.1`
