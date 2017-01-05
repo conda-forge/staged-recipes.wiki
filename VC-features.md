@@ -12,8 +12,7 @@ build:
     features:
         - vc9   # [win and py27]
         - vc10  # [win and py34]
-        - vc14  # [win and py35]
-        - vc14  # [win and py36]
+        - vc14  # [win and (py35 or py36)]
 ```
 
 Also, add a `python` dependency to the build requirements (unless it is already a requirement like NumPy for instance). And the `vc` packages for each Python at build and run.
@@ -24,13 +23,11 @@ requirements:
     - python  # [win]
     - vc 9  # [win and py27]
     - vc 10  # [win and py34]
-    - vc 14  # [win and py35]
-    - vc 14  # [win and py36]
+    - vc 14  # [win and (py35 or py36)]
   run:
     - vc 9  # [win and py27]
     - vc 10  # [win and py34]
-    - vc 14  # [win and py35]
-    - vc 14  # [win and py36]
+    - vc 14  # [win and (py35 or py36)]
 ```
 
 See: https://github.com/conda/conda/wiki/VC-features
