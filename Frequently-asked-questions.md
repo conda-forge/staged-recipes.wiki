@@ -68,7 +68,7 @@ These options should be added to setup.py if your project uses setuptools. The g
 
 ### 9. **Do I need `bld.bat` and/or `build.sh`?**
 
-In many cases, no. Python packages almost never need it. If the build can be done with one line you can put it in the `script` line of the `build` section.
+In many cases, no. Python packages almost never need it. If the build can be done with one line you can put it in the [`build/script`](http://conda.pydata.org/docs/building/meta-yaml.html#script) section.
 
 ### 10. What does being a conda-forge feedstock maintainer entail?
 
