@@ -1,6 +1,14 @@
 ### I need files in source directory for testing. How do I access them?
 
-Source directory is still available when testing and is located at  `${SRC_DIR}` (Unix) or `%SRC_DIR%` (Windows)
+Use the [`test/source_files`](http://conda.pydata.org/docs/building/meta-yaml.html#source-files) option to copy the files to the testing stage:
+
+```yaml
+test:
+  source_files:
+    - test-data.txt
+    - some/directory
+    - some/directory/pattern*.sh
+```
 
 ### Why is staged-recipes building my package 3 times when python is only a build dependency
 
