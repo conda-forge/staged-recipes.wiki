@@ -24,15 +24,15 @@ Also, add a `python` dependency to the build requirements (unless it is already 
 requirements:
   build:
     - python  # [win]
-    - vc 9  # [win and py27]
-    - vc 10  # [win and py34]
-    - vc 14  # [win and py35]
-    - vc 14  # [win and py36]
+    - vc 9    # [win and py27]
+    - vc 10   # [win and py34]
+    - vc 14   # [win and py35]
+    - vc 14   # [win and py36]
   run:
-    - vc 9  # [win and py27]
-    - vc 10  # [win and py34]
-    - vc 14  # [win and py35]
-    - vc 14  # [win and py36]
+    - vc 9    # [win and py27]
+    - vc 10   # [win and py34]
+    - vc 14   # [win and py35]
+    - vc 14   # [win and py36]
 ```
 
 See: https://github.com/conda/conda/wiki/VC-features
