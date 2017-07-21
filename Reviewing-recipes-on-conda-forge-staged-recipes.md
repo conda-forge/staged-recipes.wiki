@@ -1,0 +1,7 @@
+
+These guidelines are not exhaustive, and there are certain to be recipes that require exceptions. When in doubt, ping conda-forge/core on the PR.
+
+1. Provide forgiving "reviews;" if a recipe is good enough just merge it and work the details later. Ideally, open one or more issues on the feedstock to remind everyone to do the clean up.
+2. Fix it yourself by pushing to the PR brach if you can. In other words, prevent the "block PR due to simple issues"; when reviewing avoid asking for fixes that may block "ready-to-go" PRs; use this helpful rule to decide when to push yourself: "if it takes the same amount of time to comment and do it yourself, just do it yourself". It never hurts to add a short comment on the PR after doing this to thank the contributor for their recipe and explain what you fixed.
+3. If there are guidelines that should be added here, please add them!
+4. Follow the conda-forge code of conduct.
