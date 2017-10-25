@@ -3,7 +3,8 @@
 There are two ways to get started:
 
 a. If it is a python package you can generate a skeleton as a starting point with
-`conda skeleton pypi your_package_name`. You do *not* have to use skeleton, and the 
+`conda skeleton pypi your_package_name` (note that you have to `conda install conda-build` first).
+You do *not* have to use skeleton, and the 
 recipes produced by skeleton will need to be edited.
 
 b. Look at one of [these examples](https://github.com/conda-forge/staged-recipes/tree/master/recipes)
