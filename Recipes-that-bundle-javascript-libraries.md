@@ -1,4 +1,6 @@
-`npm` bundles all of the dependencies of a package when it install the package. Most of the time these packages are fine as `noarch` but in some cases `npm` compiles something, in which case the package needs to be built separately for each platform.
+`npm` bundles all of the dependencies of a package when it install the package, and so javascript packages generally don't need to depend on one another.
+
+Most of the time these packages are fine as `noarch: generic`. In some cases, though, `npm` compiles something, in which case the package needs to be built separately for each platform. The most common compiled dependencies are probably `node-sass` and `fsevents` (which is Mac-only and usually an optional dependency; in that case, you can either decide to keep the package `noarch` without `fsevents`, or make it arch-dependent so that Mac users get `fsevents` installed too).
 
 Check these things when reviewing recipes that package javascript libraries (see [this comment](https://github.com/conda-forge/staged-recipes/pull/4473#issuecomment-346961665) for more details):
 
@@ -9,8 +11,8 @@ requirements:
   build:
     - nodejs
 ```
-+ If the package installs a command line tool, e.g. gulp, it also needs `nodejs` at runtime.
-+ The test section should check both that the package is installed and look for binaries, like this:
++ If the package installs a command line tool, e.g. gulp, it also needs `nodejs` at runtime (and the command should of course be tested).
++ The test section should check both that the package is installed and verify that no (platform-specific) binaries were included, like this:
 ```
 est:
   requires:
