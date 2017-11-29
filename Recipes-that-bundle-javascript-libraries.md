@@ -14,7 +14,7 @@ requirements:
 + If the package installs a command line tool, e.g. gulp, it also needs `nodejs` at runtime (and the command should of course be tested).
 + The test section should check both that the package is installed and verify that no (platform-specific) binaries were included, like this:
 ```
-est:
+test:
   requires:
     - nodejs
   commands:
