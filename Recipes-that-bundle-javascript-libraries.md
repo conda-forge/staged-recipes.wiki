@@ -22,3 +22,4 @@ test:
     # Check that no native bindings are installed.
     - '[[ -z $(find $PREFIX/lib/node_modules -name binding.gyp) ]]'  # [unix]
 ```
+(The quotes are necessary because otherwise yaml will think the command is an array. The `# [unix]` selector will make the linter complain, though; need to work out something about that....)
