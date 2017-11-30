@@ -20,5 +20,5 @@ test:
   commands:
     - npm list -g {{ name }}
     # Check that no native bindings are installed.
-    - [[ -z $(find $PREFIX/lib/node_modules -name binding.gyp) ]]  # [unix]
+    - '[[ -z $(find $PREFIX/lib/node_modules -name binding.gyp) ]]'  # [unix]
 ```
