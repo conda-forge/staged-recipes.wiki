@@ -36,7 +36,7 @@ build:
     skip: true  # [win]
 ```
 
-A full description of selectors is [in the conda docs](http://conda.pydata.org/docs/building/meta-yaml.html#preprocessing-selectors).
+A full description of selectors is [in the conda docs](http://conda.pydata.org/docs/building/meta-yaml.html#preprocessing-selectors). (BROKEN LINK)
 
 ### 4. **What does `numpy x.x` mean?**
 
