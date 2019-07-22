@@ -38,12 +38,6 @@ build:
 
 A full description of selectors is [in the conda docs](http://conda.pydata.org/docs/building/meta-yaml.html#preprocessing-selectors). (BROKEN LINK)
 
-### 4. **What does `numpy x.x` mean?**
-
-If you have a package which links against numpy you need to build and run against the same version of numpy. 
-Putting `numpy x.x` in the build and run requirements ensure that a separate package will be built for each
-version of numpy that conda-forge builds against.
-
 ### 5. **What does the `build: 0` entry mean?**
 
 The build number is used when the source code for the package has not changed but you need to make a new
@@ -62,10 +56,6 @@ No, you do not.
 Short answer: yes. Long answer: In principle, as long as your dependencies are in at least one of
 your user's conda channels they will be able to install your package. In practice, that is difficult 
 to manage, and we strive to get all dependencies built in conda-forge.
-
-### 8. **When or why do I need to use `python setup.py install --single-version-externally-managed --record record.txt`?**
-
-These options should be added to setup.py if your project uses setuptools. The goal is to prevent `setuptools` from creating an `egg-info` directory because they do not interact well with conda.
 
 ### 9. **Do I need `bld.bat` and/or `build.sh`?**
 
