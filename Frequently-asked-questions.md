@@ -36,7 +36,7 @@ build:
     skip: true  # [win]
 ```
 
-A full description of selectors is [in the conda docs](http://conda.pydata.org/docs/building/meta-yaml.html#preprocessing-selectors). (BROKEN LINK)
+A full description of selectors is [in the conda docs](http://conda.pydata.org/docs/building/meta-yaml.html#preprocessing-selectors).
 
 ### 5. **What does the `build: 0` entry mean?**
 
